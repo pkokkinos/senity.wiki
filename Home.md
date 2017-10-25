@@ -2,10 +2,14 @@
 SENITY is an emulator for smart energy deployments targeting city environments. It can emulate sites that contain a smart energy meter, smart energy devices and appliances. Its goal is to become a mininet-like tool promoting research in the respective field, making possible to evaluate algorithms, energy models and complete energy systems (e.g. for demand/response, pricing etc), in various city scenarios.
 
 ## Architecture
-SENITY constis of the following entities: Site, Emulation Manager, Communication Bus, Console, UI.
-For the site we follow the "allInOne" approach where all of a site's entities are emulated in single process. The Emulation Manager is responsible for setting up a particular scenario with a number of sites, devices and energy profiles. All the entities interact through the Communication Bus, exchanging measurements and commands. Through Console a user is able to control an emulation scenario, e.g. by turning on and off devices and also get infomration regarding the sites, the devices and their status. UI presents various statistics.
+SENITY constis of the following entities: 
+* Site: For the site we follow the "allInOne" approach where all of a site's entities are emulated in single process. 
+* Emulation Manager: The Emulation Manager is responsible for setting up a particular scenario with a number of sites, devices and energy profiles.
+* Communication Bus: All the entities interact through the Communication Bus, exchanging measurements and commands. 
+* Console: Through Console a user is able to control an emulation scenario, e.g. by turning on and off devices and also get infomration regarding the sites, the devices and their status.
+* UI:  UI presents various statistics.
 
-##Operational Flow
+## Operational Flow
 The overall operation flow of SENITY is described below:
 1. Site and device configurations in json format are created.
 2. A scenario is defined in json, utilizing existing site and device configurations.
