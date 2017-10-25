@@ -1,1 +1,3 @@
-Welcome to the senity wiki!
+## Architecture
+SENITY constis of the following entities: Site, Emulation Manager, Communication Bus, Console, UI.
+For the site we follow the "allInOne" approach where all of a site's entities are emulated in single process. The Emulation Manager is responsible for setting up a particular scenario with a number of sites, devices and energy profiles. All the entities interact through the Communication Bus, exchanging measurements and commands. Through Console a user is able to control an emulation scenario, e.g. turning on and off devices and also get infomration regarding the sites, the devices and their status.
