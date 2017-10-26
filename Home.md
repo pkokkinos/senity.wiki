@@ -20,16 +20,3 @@ The overall operation flow of SENITY is described below:
 
 ## Configuration files
 SENITY has a configuration file:
->  # this is the configuration file for senity
->  [General]
->  # the folder where device profiles are located
->  devices_folder = devices
->  # the folder where site descirptions are located
->  sites_folder = sites
->  # the file holding the log file, if empty logging is disabled
->  log_file = senity.log
->  # the waiting time for a console command, which interacts with the mqtt
->  console_cmd_waiting = 10
->  # the mqtt broker ip and port
->  mqtt_broker_ip = 127.0.0.1
->  mqtt_broker_port = 1883
