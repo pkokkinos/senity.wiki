@@ -1,22 +1,12 @@
 ## Synopsis
 SENITY is an emulator for smart energy deployments targeting city environments. It can emulate sites that contain a smart energy meter, smart energy devices and appliances. Its goal is to become a mininet-like tool promoting research in the respective field, making possible to evaluate algorithms, energy models and complete energy systems (e.g. for demand/response, pricing etc), in various city scenarios.
+For more informations regarding architecture, implementation, installation and usage please refer to the https://github.com/pkokkinos/senity/wiki.
 
-## Architecture
-SENITY constis of the following entities: 
-* Site: For the site we follow the "allInOne" approach where all of a site's entities are emulated in single process. 
-* Emulation Manager: The Emulation Manager is responsible for setting up a particular scenario with a number of sites, devices and energy profiles.
-* Communication Bus: All the entities interact through the Communication Bus, exchanging measurements and commands. 
-* Console: Through Console a user is able to control an emulation scenario, e.g. by turning on and off devices and also get infomration regarding the sites, the devices and their status.
-* UI:  UI presents various statistics.
+## Set up
+To setup the environment one needs to i) get the files, ii) install and run mosquitto mqtt broker, using the latest source and compiling/running with websocket support, iii) install necessary python libraries (e.g., paho, prompt_toolkit), iv) in the ui/dashboard.js setup the ip of your machine
 
-## Operational Flow
-The overall operation flow of SENITY is described below:
-1. Site and device configurations in json format are created.
-2. A scenario is defined in json, utilizing existing site and device configurations.
-3. The emulator reads the scenario and creates the respective emulated entities (sites, devices).
-4. The emulator passes through the communication bus the necessary conf info and configures the other software components.
-5. The sites are initiated and start operating sending consumption data and reacting to commands.
-6. Events (weather, time of day etc, on/off commands) are send by the emulator through the communication bus and the devices act accordingly.
+## Run
+To run senity simply hit: python senity.py -c senity.conf -s scenarios/emuScenario01.json and you are done. A console will appear through which one is able to issue a number of commands (e.g. turning on/off devices) and also visit your_ip:8080/dashboard.html
 
-## Configuration files
-SENITY has a configuration file:
+## Contact
+Panagiotis Kokkinos, kokkinop@gmail.com
